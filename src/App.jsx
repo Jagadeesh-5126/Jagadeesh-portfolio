@@ -271,11 +271,13 @@ function App() {
                 </div>
 
                 <a
-                  href="#contact"
-                  className="project-link"
-                >
-                  Project Details →
-                </a>
+  href="/projects/IPv4_Connectivity_Troubleshooting_Project.pptx"
+  target="_blank"
+  rel="noreferrer"
+  className="project-link"
+>
+  View Project PPT →
+</a>
               </article>
 
             </div>
