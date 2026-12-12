@@ -354,7 +354,7 @@ function App() {
               <div className="contact-links">
 
                 <a
-                  href="mailto:jagadeeshtadepalli7@gmail.com"
+                  href="mailto:jagadeeshtadepalli6@gmail.com"
                   className="contact-link"
                 >
                   Email
